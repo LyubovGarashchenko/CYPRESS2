@@ -1,0 +1,21 @@
+{
+   "week": ".page-nav__day",
+    "title": ".page-header__title",
+   
+    "movie": ".movie__title",
+    
+    "movie2": "conf-step__movie-title", 
+    "adminTitle": ".page-header__subtitle",
+
+    "emailField": "[type='email']",
+    "passField": "[type='password']",
+
+    "scheme": ".buying-scheme__wrapper",
+    "seatPlace": " > :nth-child",
+
+    "email": "input[placeholder='example@domain.xyz']",
+    "password": "input[name='password']",
+    "buttonLoginIn": ".login__button",
+
+    "button": ".acceptin-button"
+}

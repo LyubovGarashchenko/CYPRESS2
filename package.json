@@ -1,0 +1,15 @@
+{
+  "name": "cypress2",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "cypress run",
+    "test1": "npx cypress open"
+  },
+  "author": "Lyubov Garashchenko",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "cypress": "^15.15.0"
+  }
+}
